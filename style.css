@@ -1,0 +1,20 @@
+#social-media {
+    background: red;
+}
+.media_link{
+    padding: 1ram;
+    max-width: 15rem;
+    margin-left: 1rem;
+    border: 2px solid black;
+    border-radius: 0.5rem;
+}
+#Heading {
+    font-family: "Rubix Vinyl", serif;
+}
+html {    
+    scroll-behavior: smooth;
+}
+body {
+    background: yellow;
+    font-family: "Baloo Tamma 2" , cursive;
+}
